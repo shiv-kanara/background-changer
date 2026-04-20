@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Changer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎨 Background Changer</h1>
+
+    <div class="controls">
+        <input type="color" id="colorPicker">
+
+        <button id="randomBtn">Random</button>
+        <button id="gradientBtn">Gradient</button>
+
+        <label class="upload-btn">
+            Upload Image
+            <input type="file" id="imageUpload" hidden>
+        </label>
+
+        <button id="resetBtn">Reset</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
